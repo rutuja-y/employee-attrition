@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+attrition_model.pkl
+scaler.pkl
+encoder.pkl
+*.csv
+.venv/
+env/
+attrition-env/
